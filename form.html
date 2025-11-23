@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TestPlayground - Form</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="form.html" class="active">Form</a></li>
+            <li><a href="table.html">Table</a></li>
+            <li><a href="about.html">About</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container">
+        <h1>Form Page</h1>
+        <form id="testForm" class="form-container">
+            <div class="form-group">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" placeholder="Enter your name">
+            </div>
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email">
+            </div>
+            <button type="submit" class="btn-primary">Submit</button>
+        </form>
+        <div id="formMessage" class="message-display"></div>
+    </main>
+
+    <script>
+        // Form Validation and Submission
+        document.getElementById('testForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('name').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const messageDisplay = document.getElementById('formMessage');
+            
+            if (name === '' || email === '') {
+                messageDisplay.textContent = 'Please fill all fields.';
+                messageDisplay.className = 'message-display error';
+            } else {
+                messageDisplay.textContent = 'Form submitted!';
+                messageDisplay.className = 'message-display success';
+            }
+        });
+    </script>
+</body>
+</html>
+

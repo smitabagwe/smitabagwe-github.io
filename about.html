@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TestPlayground - About</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="form.html">Form</a></li>
+            <li><a href="table.html">Table</a></li>
+            <li><a href="about.html" class="active">About</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container">
+        <h1>About TestPlayground</h1>
+        <div class="about-content">
+            <p>
+                TestPlayground is a minimal, beginner-friendly website designed to help students learn and practice 
+                manual and automated testing using Selenium WebDriver.
+            </p>
+            <p>
+                This website contains basic UI components that are commonly tested in web applications:
+            </p>
+            <ul>
+                <li>Navigation links</li>
+                <li>Forms with validation</li>
+                <li>Data tables</li>
+                <li>Right-click context menus</li>
+                <li>Interactive buttons</li>
+            </ul>
+            <p>
+                Use this playground to practice your Selenium automation skills and test various web elements.
+            </p>
+        </div>
+
+        <!-- Right-Click Context Menu Section -->
+        <div class="context-menu-section">
+            <h2>Right-Click Context Menu</h2>
+            <div id="rightClickBox" class="right-click-box">
+                Right-Click Here
+            </div>
+        </div>
+    </main>
+
+    <!-- Custom Context Menu -->
+    <div id="contextMenu" class="context-menu">
+        <div class="context-menu-item" data-action="edit">Edit</div>
+        <div class="context-menu-item" data-action="delete">Delete</div>
+        <div class="context-menu-item" data-action="refresh">Refresh</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

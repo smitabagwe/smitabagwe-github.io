@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TestPlayground - Home</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <ul>
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="form.html">Form</a></li>
+            <li><a href="table.html">Table</a></li>
+            <li><a href="about.html">About</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container">
+        <h1>Welcome to TestPlayground</h1>
+        <p class="intro">
+            This is a minimal, beginner-friendly website designed for students to practice manual and automated testing using Selenium. 
+            Explore the different pages to test various UI components and interactions.
+        </p>
+        <button id="showMessageBtn" class="btn-primary">Show Message</button>
+        <div id="messageDisplay" class="message-display"></div>
+
+        <!-- Right-Click Context Menu Section -->
+        <div class="context-menu-section">
+            <h2>Right-Click Context Menu</h2>
+            <div id="rightClickBox" class="right-click-box">
+                Right-Click Here
+            </div>
+        </div>
+    </main>
+
+    <!-- Custom Context Menu -->
+    <div id="contextMenu" class="context-menu">
+        <div class="context-menu-item" data-action="edit">Edit</div>
+        <div class="context-menu-item" data-action="delete">Delete</div>
+        <div class="context-menu-item" data-action="refresh">Refresh</div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // Show Message Button Functionality
+        document.getElementById('showMessageBtn').addEventListener('click', function() {
+            const messageDisplay = document.getElementById('messageDisplay');
+            messageDisplay.textContent = 'Button clicked successfully!';
+            messageDisplay.style.display = 'block';
+        });
+    </script>
+</body>
+</html>
+
